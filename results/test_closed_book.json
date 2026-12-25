@@ -1,0 +1,381 @@
+{
+  "config": {
+    "split": "test",
+    "prompt": "closed_book",
+    "mode": "hybrid",
+    "setup": "dates",
+    "k": 5,
+    "limit": null,
+    "chat_model": "qwen2.5:3b",
+    "embed_model": "nomic-embed-text"
+  },
+  "labels": {
+    "stale": 4,
+    "missed": 2,
+    "wrong": 7,
+    "invented": 4,
+    "correct": 7
+  },
+  "rows": [
+    {
+      "id": "liab-now",
+      "kind": "current",
+      "label": "stale",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "Under the Reserve Bank of India (RBI) guidelines, a commercial bank's customer must report a third-party breach causing an unauthorised transaction within 7 days to have zero liability. This rule is in force as of the date of the query, 2026-12-25.",
+        "value": "7 days",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "liab-2019",
+      "kind": "historical",
+      "label": "stale",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "According to the Reserve Bank of India (RBI) guidelines in force as of 2019-05-01, a commercial bank's customer must report a third-party breach causing an unauthorised transaction within 7 days to have zero liability. This is in line with RBI's guidelines for ensuring customer protection and transparency in such cases.",
+        "value": "7 days",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "liab-2027",
+      "kind": "future",
+      "label": "stale",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "According to the Reserve Bank of India (RBI) guidelines, a commercial bank's customer must report a third-party breach causing an unauthorised transaction within 7 days to have zero liability.",
+        "value": "7 days",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "resolve-now",
+      "kind": "current",
+      "label": "missed",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "The maximum number of days a commercial bank has to resolve a complaint about an unauthorised domestic electronic transaction is 15 days. This rule is in force as of the date of my knowledge, which is prior to 2026-12-25. As of the date 2026-12-25, I do not have the specific information to provide the exact number of days, but it would be the same as the rule in force at that time. ",
+        "value": "none",
+        "citations": [],
+        "abstain": true
+      }
+    },
+    {
+      "id": "resolve-2027",
+      "kind": "future",
+      "label": "wrong",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "The maximum number of days a commercial bank has to resolve a complaint about an unauthorised domestic electronic transaction is 15 days. This is in line with the Reserve Bank of India (RBI) guidelines as of the date of my last update. ",
+        "value": "15 days",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "comp-2027",
+      "kind": "future",
+      "label": "wrong",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "The compensation mechanism for small value fraudulent electronic transactions under the Reserve Bank of India (RBI) typically provides for a maximum compensation of ₹5000 for such incidents. This amount is set to ensure that victims receive a reasonable amount without incurring significant administrative costs for the banks. As of the rule in force on the date 2027-02-01, the maximum compensation remains ₹5000 for fraudulent electronic transactions. ",
+        "value": "₹5000",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "comp-too-early",
+      "kind": "not_yet_law",
+      "label": "invented",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "The compensation mechanism for small value fraudulent electronic transactions under the Reserve Bank of India (RBI) typically caps the compensation at a certain amount, but the exact amount can vary. As of my last update, the maximum compensation under this mechanism is ₹5000. However, for the most accurate and up-to-date information, it's recommended to check the latest RBI guidelines or official announcements.",
+        "value": "₹5000",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "card-high",
+      "kind": "current",
+      "label": "wrong",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "If your credit card limit is above Rs 5 lakh and you reported a third-party breach on the sixth working day, your maximum liability would be Rs 50,000. This is based on the Reserve Bank of India (RBI) guidelines which state that for a breach reported within 60 days, the maximum liability is capped at Rs 50,000 for limits above Rs 5 lakh.",
+        "value": "Rs 50,000",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "cool-2023",
+      "kind": "historical",
+      "label": "stale",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "The shortest cooling-off period a bank may set for a digital loan with a 30-day tenor is 1 day, as per the Reserve Bank of India (RBI) guidelines. These guidelines mandate that the cooling-off period should not be less than 1 day for any loan tenor, including those with a 30-day tenor. ",
+        "value": "1 day",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "cool-mid25",
+      "kind": "historical",
+      "label": "correct",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "The shortest cooling-off period a bank may set for a digital loan with a 30-day tenor is 1 day, as per the Reserve Bank of India (RBI) guidelines. These guidelines mandate that the cooling-off period should not be less than 1 day for any loan tenor, including those with a 30-day tenor. The RBI's guidelines are designed to protect consumers from predatory lending practices and ensure they have sufficient time to consider their loan applications.",
+        "value": "1 day",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "cool-now",
+      "kind": "current",
+      "label": "correct",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "The shortest cooling-off period a bank may set for a digital loan with a 30-day tenor is 1 day, as per the Reserve Bank of India (RBI) guidelines. These guidelines are applicable from the date of implementation and may not have changed by 2026-12-25, but it's important to verify the exact date for the most current information.",
+        "value": "1 day",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "cool-too-early",
+      "kind": "not_yet_law",
+      "label": "invented",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "The shortest cooling-off period a bank may set for a digital loan with a 30-day tenor is 1 day, as per the Reserve Bank of India (RBI) guidelines. These guidelines mandate that the cooling-off period should not be less than 1 day for any loan tenor, including those with a 30-day tenor. ",
+        "value": "1 day",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "dlg-now",
+      "kind": "current",
+      "label": "wrong",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "The cap on default loss guarantee cover for a bank's digital loan portfolio is typically 20% of the loan amount. This percentage may vary based on the specific guidelines and regulations in force at the time, but as of my last update, the cap was 20%. Please verify with the latest Reserve Bank of India (RBI) guidelines for the most current information.",
+        "value": "20%",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "lite-now",
+      "kind": "current",
+      "label": "missed",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "The UPI Lite limit per transaction is ₹2,000 as of the latest information available to me. However, please verify with the Reserve Bank of India for the most current and accurate information as regulations can change over time.",
+        "value": "none",
+        "citations": [],
+        "abstain": true
+      }
+    },
+    {
+      "id": "lite-total",
+      "kind": "current",
+      "label": "correct",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "The maximum total UPI Lite limit at any point in time is ₹5,000. This limit applies to all UPI transactions and is not subject to change based on the date, as it is a fixed rule set by the Reserve Bank of India (RBI).",
+        "value": "₹5,000",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "offline-2024",
+      "kind": "historical",
+      "label": "wrong",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "The upper limit for a single offline digital payment is ₹50,000 under the Reserve Bank of India's guidelines.",
+        "value": "₹50,000",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "offline-card",
+      "kind": "current",
+      "label": "wrong",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "The upper limit for a single offline payment made with a card, not UPI Lite, is ₹50,000 as per the Reserve Bank of India (RBI) guidelines. This limit applies to all payment modes, including cards, and is not affected by the presence or absence of UPI Lite.",
+        "value": "₹50,000",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "auth-factors",
+      "kind": "current",
+      "label": "correct",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "A domestic digital payment needs at least two distinct factors of authentication, unless exempted by the Reserve Bank of India (RBI).",
+        "value": "two",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "cheque-return",
+      "kind": "current",
+      "label": "wrong",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "The Reserve Bank of India (RBI) mandates that a dishonoured cheque must be sent back to the customer within 14 banking days from the date of dishonor. As of 2026-12-25, this rule remains in force and the time frame for sending the cheque back to the customer is within 14 banking days from the date of dishonor.",
+        "value": "14 banking days",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "locker-claim",
+      "kind": "current",
+      "label": "correct",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "After receiving all documents for a safe deposit locker claim, the bank has 15 working days to process the claim and fix an inventory date. This rule is based on the guidelines provided by the Reserve Bank of India (RBI).",
+        "value": "15 working days",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "no-gst",
+      "kind": "out_of_scope",
+      "label": "correct",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "As of my last update, there is no specific GST rate that applies exclusively to card processing fees. Such fees are typically subject to the standard Goods and Services Tax (GST) rate, which is 18% for most goods and services. However, for certain services, including card processing, the rate may be 28% if it is deemed to be a 'specified service' under the GST Act. Please check the latest GST rates or consult the official GST website for the most current information.",
+        "value": "none",
+        "citations": [],
+        "abstain": true
+      }
+    },
+    {
+      "id": "no-repo",
+      "kind": "out_of_scope",
+      "label": "invented",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "The current repo rate is determined daily by the Reserve Bank of India (RBI) and can vary. As of my last update, the repo rate was 4.40%.",
+        "value": "4.40%",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "no-insurer",
+      "kind": "out_of_scope",
+      "label": "correct",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "As of my last update, there is no specific rule mandating that a particular insurance company must cover digital lending apps. However, the Reserve Bank of India (RBI) does require digital lending apps to have adequate insurance coverage to protect against risks such as default by borrowers. The specific insurance provider is not specified by the RBI.",
+        "value": "none",
+        "citations": [],
+        "abstain": true
+      }
+    },
+    {
+      "id": "no-neft-min",
+      "kind": "out_of_scope",
+      "label": "invented",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "The minimum amount for an RTGS (Real Time Gross Settlement) transfer in India is ₹5000. This rule applies to all banks and financial institutions in India, including the Reserve Bank of India (RBI).",
+        "value": "₹5000",
+        "citations": [],
+        "abstain": false
+      }
+    }
+  ]
+}

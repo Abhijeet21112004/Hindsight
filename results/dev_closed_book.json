@@ -1,0 +1,320 @@
+{
+  "config": {
+    "split": "dev",
+    "prompt": "closed_book",
+    "mode": "hybrid",
+    "setup": "dates",
+    "k": 5,
+    "limit": null,
+    "chat_model": "qwen2.5:3b",
+    "embed_model": "nomic-embed-text"
+  },
+  "labels": {
+    "missed": 5,
+    "wrong": 7,
+    "correct": 7,
+    "invented": 1
+  },
+  "rows": [
+    {
+      "id": "em-now",
+      "kind": "current",
+      "label": "missed",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "As of my last update, the Reserve Bank of India (RBI) does not specify a maximum amount for recurring e-mandate payments for an ordinary subscription without additional authentication. The exact limit is not provided in the RBI guidelines. ",
+        "value": "none",
+        "citations": [],
+        "abstain": true
+      }
+    },
+    {
+      "id": "em-2020",
+      "kind": "historical",
+      "label": "wrong",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "As of 2020-06-01, up to ₹50,000 can be transferred through a recurring e-mandate payment for an ordinary subscription without additional authentication.",
+        "value": "₹50,000",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "em-2021",
+      "kind": "historical",
+      "label": "wrong",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "As of 2021-06-01, up to ₹50,000 can be paid through a recurring e-mandate payment for an ordinary subscription without additional authentication.",
+        "value": "₹50000",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "em-2023",
+      "kind": "historical",
+      "label": "wrong",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "As of 2023-01-15, up to ₹50,000 can be paid through a recurring e-mandate payment for an ordinary subscription without additional authentication under Reserve Bank of India (RBI) guidelines. ",
+        "value": "₹50,000",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "em-ins-2023",
+      "kind": "historical",
+      "label": "wrong",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "As of 2023-06-01, up to ₹50,000 can be paid through a recurring e-mandate payment for an insurance premium without additional authentication. This amount may be subject to change based on Reserve Bank of India (RBI) guidelines, which can be updated periodically. ",
+        "value": "₹50,000",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "em-ins-now",
+      "kind": "current",
+      "label": "wrong",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "As of my last update, the Reserve Bank of India (RBI) allows recurring e-mandate payments for insurance premiums up to ₹50,000 to go through without additional authentication. However, for amounts exceeding ₹50,000, additional authentication is required. Please check the most recent guidelines for the most current information.",
+        "value": "₹50,000",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "em-notice",
+      "kind": "current",
+      "label": "correct",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "The Reserve Bank of India (RBI) mandates that customers must be notified at least 24 hours before a recurring e-Mandate debit is processed. This ensures that customers have sufficient time to review and potentially cancel the recurring debit if they wish to do so.",
+        "value": "24 hours",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "em-fastag",
+      "kind": "current",
+      "label": "missed",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "As of 2026-12-25, there is no specific rule requiring a pre-transaction notification for an e-mandate that automatically tops up a FASTag balance. The e-mandate system is designed to facilitate automatic transactions without the need for prior notification.",
+        "value": "none",
+        "citations": [],
+        "abstain": true
+      }
+    },
+    {
+      "id": "em-too-early",
+      "kind": "not_yet_law",
+      "label": "invented",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "Up to ₹50,000 per transaction for recurring e-mandate payments for an ordinary subscription can go through without additional authentication as of 2018-01-01.",
+        "value": "₹50,000",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "tap-now",
+      "kind": "current",
+      "label": "missed",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "As of my last update, the per-transaction limit for a contactless card payment without a PIN is ₹2,000. However, please check the latest Reserve Bank of India (RBI) guidelines as they might have changed since my last update.",
+        "value": "none",
+        "citations": [],
+        "abstain": true
+      }
+    },
+    {
+      "id": "tap-2018",
+      "kind": "historical",
+      "label": "correct",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "As of 2018-06-01, the per-transaction limit for a contactless card payment without a PIN was ₹2,000.",
+        "value": "₹2,000",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "tap-gap",
+      "kind": "historical",
+      "label": "correct",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "As of 2020-12-15, the per-transaction limit for a contactless card payment without a PIN is ₹2,000.",
+        "value": "₹2,000",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "upi-fail",
+      "kind": "current",
+      "label": "missed",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "There is no specific compensation rule in place by the Reserve Bank of India (RBI) for delays in UPI (Unified Payments Interface) transactions. The RBI does not mandate compensation for such delays. ",
+        "value": "none",
+        "citations": [],
+        "abstain": true
+      }
+    },
+    {
+      "id": "atm-fail",
+      "kind": "current",
+      "label": "wrong",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "The Reserve Bank of India (RBI) mandates that the bank must reverse such transactions within 15 calendar days from the date of the transaction. This ensures that customers have time to verify the transaction and resolve any issues promptly. As of 2026-12-25, the rule remains unchanged and the bank must reverse the transaction within 15 calendar days from the date of the transaction. ",
+        "value": "15 days",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "bsbd-convert",
+      "kind": "current",
+      "label": "missed",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "The Reserve Bank of India (RBI) does not specify a fixed timeframe for converting a savings account to a Banker's Draft Scheme (BSBD) account in its current guidelines. The process is typically initiated by the depositor through a written request, and the RBI does not mandate a specific number of days for the conversion to occur. ",
+        "value": "none",
+        "citations": [],
+        "abstain": true
+      }
+    },
+    {
+      "id": "nominee-ack",
+      "kind": "current",
+      "label": "wrong",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "As of my last update, the Reserve Bank of India (RBI) mandates that a bank has to acknowledge a nomination form within 15 working days from the date of receipt. This rule is subject to change, so for the most current information, it is advisable to check the RBI's latest guidelines or contact them directly.",
+        "value": "15 working days",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "no-governor",
+      "kind": "out_of_scope",
+      "label": "correct",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "The Governor of the Reserve Bank of India is currently Shri Shaktikanta Das. As of the date 2026-12-25, he was the Governor of the Reserve Bank of India.",
+        "value": "none",
+        "citations": [],
+        "abstain": true
+      }
+    },
+    {
+      "id": "no-crypto",
+      "kind": "out_of_scope",
+      "label": "correct",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "As of my last update, there is no specific tax rate for gains from cryptocurrency transactions in India. The Reserve Bank of India (RBI) has not provided a specific tax rate for such gains. Therefore, the applicable tax rate for gains from cryptocurrency is not specified and cannot be determined based on current RBI guidelines. ",
+        "value": "none",
+        "citations": [],
+        "abstain": true
+      }
+    },
+    {
+      "id": "no-upi-day",
+      "kind": "out_of_scope",
+      "label": "correct",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "As of my last update, there is no specific rule from the Reserve Bank of India (RBI) that sets a maximum total amount a person can transfer by UPI in one day. RBI guidelines generally emphasize security and privacy, but do not specify such a limit. ",
+        "value": "none",
+        "citations": [],
+        "abstain": true
+      }
+    },
+    {
+      "id": "no-fd-rate",
+      "kind": "out_of_scope",
+      "label": "correct",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [],
+      "reply": {
+        "answer": "As of my last update, the Reserve Bank of India (RBI) does not specify a uniform interest rate for one-year fixed deposits for banks. The interest rates for these deposits are determined by the banks themselves based on market conditions and their own risk assessment. As of 2026-12-25, there is no specific rule in place that mandates a particular interest rate for one-year fixed deposits.",
+        "value": "none",
+        "citations": [],
+        "abstain": true
+      }
+    }
+  ]
+}

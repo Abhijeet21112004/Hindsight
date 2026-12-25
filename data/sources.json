@@ -1,0 +1,321 @@
+[
+  {
+    "doc_id": "emandate-2019",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11668&Mode=0",
+    "title": "Processing of e-mandate on cards for recurring transactions",
+    "issued": "2019-08-21",
+    "effective_from": "2019-09-01",
+    "effective_to": "2026-04-21",
+    "amends": [],
+    "status_basis": "Repealed by para 11 of the E-mandate Framework, 2026",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "emandate-upi-2020",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11784&Mode=0",
+    "title": "Processing of e-mandate in UPI for recurring transactions",
+    "issued": "2020-01-10",
+    "effective_from": "2020-01-10",
+    "effective_to": "2026-04-21",
+    "amends": [
+      "emandate-2019"
+    ],
+    "status_basis": "Repealed by para 11 of the E-mandate Framework, 2026",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "emandate-2020",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12002&Mode=0",
+    "title": "Processing of e-mandates for recurring transactions (limit raised to Rs 5,000)",
+    "issued": "2020-12-04",
+    "effective_from": "2021-01-01",
+    "effective_to": "2026-04-21",
+    "amends": [
+      "emandate-2019"
+    ],
+    "status_basis": "Repealed by para 11 of the E-mandate Framework, 2026; new limit applies from January 1, 2021",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "emandate-2021",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12051&Mode=0",
+    "title": "Framework for processing of e-mandates for recurring online transactions (deadline extension)",
+    "issued": "2021-03-31",
+    "effective_from": "2021-03-31",
+    "effective_to": "2026-04-21",
+    "amends": [
+      "emandate-2020"
+    ],
+    "status_basis": "Repealed by para 11 of the E-mandate Framework, 2026",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "emandate-2022",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12341&Mode=0",
+    "title": "Processing of e-mandates for recurring transactions (limit raised to Rs 15,000)",
+    "issued": "2022-06-16",
+    "effective_from": "2022-06-16",
+    "effective_to": "2026-04-21",
+    "amends": [
+      "emandate-2019",
+      "emandate-2020"
+    ],
+    "status_basis": "Repealed by para 11 of the E-mandate Framework, 2026",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "emandate-2023",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12570&Mode=0",
+    "title": "Processing of e-mandates for recurring transactions (Rs 1,00,000 for selected categories)",
+    "issued": "2023-12-12",
+    "effective_from": "2023-12-12",
+    "effective_to": "2026-04-21",
+    "amends": [
+      "emandate-2022"
+    ],
+    "status_basis": "Repealed by para 11 of the E-mandate Framework, 2026",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "emandate-2024",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12722&Mode=0",
+    "title": "Processing of e-mandates for recurring transactions (FASTag and NCMC)",
+    "issued": "2024-08-22",
+    "effective_from": "2024-08-22",
+    "effective_to": "2026-04-21",
+    "amends": [
+      "emandate-2019"
+    ],
+    "status_basis": "Repealed by para 11 of the E-mandate Framework, 2026",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "emandate-2026",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13374&Mode=0",
+    "title": "Digital Payments - E-mandate Framework, 2026",
+    "issued": "2026-04-21",
+    "effective_from": "2026-04-21",
+    "effective_to": null,
+    "amends": [],
+    "status_basis": "Effective immediately (para 1)",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "contactless-2015",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=9718&Mode=0",
+    "title": "Card Payments - Relaxation in AFA for small value card present transactions",
+    "issued": "2015-05-14",
+    "effective_from": "2015-05-14",
+    "effective_to": null,
+    "amends": [],
+    "status_basis": "Never repealed; its limit was raised by the December 2020 circular",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "contactless-2020",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11999&Mode=0",
+    "title": "Card transactions in Contactless mode - Relaxation in requirement of AFA",
+    "issued": "2020-12-04",
+    "effective_from": "2021-01-01",
+    "effective_to": null,
+    "amends": [
+      "contactless-2015"
+    ],
+    "status_basis": "Para 4; listed as an existing exemption in Annexure-1 of the 2025 authentication directions",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "offline-2023",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12531&Mode=0",
+    "title": "Enhancing transaction limits for Small Value Digital Payments in Offline Mode",
+    "issued": "2023-08-24",
+    "effective_from": "2023-08-24",
+    "effective_to": null,
+    "amends": [],
+    "status_basis": "Para 3",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "offline-2024",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12752&Mode=0",
+    "title": "Amendment to Framework for Small Value Digital Payments in Offline Mode (UPI Lite)",
+    "issued": "2024-12-04",
+    "effective_from": "2024-12-04",
+    "effective_to": null,
+    "amends": [
+      "offline-2023"
+    ],
+    "status_basis": "Para 3",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "offline-framework",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12215&Mode=0",
+    "title": "Framework for Small Value Digital Payments in Offline Mode (text as updated December 4, 2024)",
+    "issued": "2022-01-03",
+    "effective_from": "2024-12-04",
+    "effective_to": null,
+    "amends": [],
+    "status_basis": "RBI publishes only the updated text, so this version is dated from its last update",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "lending-2022",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12382&Mode=0",
+    "title": "Guidelines on Digital Lending",
+    "issued": "2022-09-02",
+    "effective_from": "2022-09-02",
+    "effective_to": "2025-05-08",
+    "amends": [],
+    "status_basis": "Page marked repealed by the Digital Lending Directions, 2025",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "dlg-2023",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12514&Mode=0",
+    "title": "Guidelines on Default Loss Guarantee (DLG) in Digital Lending",
+    "issued": "2023-06-08",
+    "effective_from": "2023-06-08",
+    "effective_to": "2025-05-08",
+    "amends": [],
+    "status_basis": "Page marked repealed by the Digital Lending Directions, 2025",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "lending-2025",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12848&Mode=0",
+    "title": "Reserve Bank of India (Digital Lending) Directions, 2025",
+    "issued": "2025-05-08",
+    "effective_from": "2025-05-08",
+    "effective_to": "2025-11-28",
+    "amends": [],
+    "status_basis": "Consolidated and repealed (commercial banks) by the directions of November 28, 2025",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "lending-banks-2025",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13156&Mode=0",
+    "title": "RBI (Commercial Banks - Credit Facilities) Directions, 2025: digital lending chapter",
+    "issued": "2025-11-28",
+    "effective_from": "2025-11-28",
+    "effective_to": null,
+    "amends": [],
+    "status_basis": "Paras 2 and 451",
+    "excerpt_begin": "Chapter III - Digital Lending Guidelines",
+    "excerpt_end": "Chapter IV - Lending against Gold and Silver Collateral",
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "liability-2017",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11040&Mode=0",
+    "title": "Customer Protection - Limiting Liability of Customers in Unauthorised Electronic Banking Transactions",
+    "issued": "2017-07-06",
+    "effective_from": "2017-07-06",
+    "effective_to": "2025-11-28",
+    "amends": [],
+    "status_basis": "Consolidated and repealed (commercial banks) by the directions of November 28, 2025",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "liability-2025",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13140&Mode=0",
+    "title": "RBI (Commercial Banks - Responsible Business Conduct) Directions, 2025: section D, limiting liability",
+    "issued": "2025-11-28",
+    "effective_from": "2025-11-28",
+    "effective_to": "2027-01-01",
+    "amends": [],
+    "status_basis": "Paras 64 to 76 replaced for transactions on or after January 1, 2027",
+    "excerpt_begin": "D. Limiting Liability of Customers in Unauthorised Electronic Banking Transactions",
+    "excerpt_end": "E. Levy of Service Charges",
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "liability-2027",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0",
+    "title": "RBI (Commercial Banks - Responsible Business Conduct) Third Amendment Directions, 2026",
+    "issued": "2026-06-24",
+    "effective_from": "2027-01-01",
+    "effective_to": null,
+    "amends": [],
+    "status_basis": "Para 3(2): transactions on or after January 1, 2027",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "bank-conduct-2025",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13140&Mode=0",
+    "title": "RBI (Commercial Banks - Responsible Business Conduct) Directions, 2025: all other sections",
+    "issued": "2025-11-28",
+    "effective_from": "2025-11-28",
+    "effective_to": null,
+    "amends": [],
+    "status_basis": "Paras 2 and 464",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": [
+      "D. Limiting Liability of Customers in Unauthorised Electronic Banking Transactions",
+      "E. Levy of Service Charges"
+    ]
+  },
+  {
+    "doc_id": "auth-2025",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12898&Mode=0",
+    "title": "RBI (Authentication mechanisms for digital payment transactions) Directions, 2025",
+    "issued": "2025-09-25",
+    "effective_from": "2026-04-01",
+    "effective_to": null,
+    "amends": [],
+    "status_basis": "Compliance required by April 1, 2026",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": null
+  },
+  {
+    "doc_id": "failed-txn-2019",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11693&Mode=0",
+    "title": "Harmonisation of Turn Around Time and customer compensation for failed transactions",
+    "issued": "2019-09-20",
+    "effective_from": "2019-10-15",
+    "effective_to": null,
+    "amends": [],
+    "status_basis": "Para 7; no repeal found in the documents collected here",
+    "excerpt_begin": null,
+    "excerpt_end": null,
+    "excerpt_cut": null
+  }
+]

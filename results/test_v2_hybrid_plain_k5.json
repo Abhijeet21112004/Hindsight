@@ -1,0 +1,584 @@
+{
+  "config": {
+    "split": "test",
+    "prompt": "v2",
+    "mode": "hybrid",
+    "setup": "plain",
+    "k": 5,
+    "limit": null,
+    "chat_model": "qwen2.5:3b",
+    "embed_model": "nomic-embed-text"
+  },
+  "labels": {
+    "correct": 16,
+    "stale": 3,
+    "invented": 5
+  },
+  "rows": [
+    {
+      "id": "liab-now",
+      "kind": "current",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [
+        "liability-2017#4",
+        "liability-2027#11",
+        "liability-2017#7",
+        "liability-2025#5",
+        "liability-2017#6"
+      ],
+      "reply": {
+        "answer": "A commercial bank's customer must report a third-party breach caused unauthorised transaction within three working days to have zero liability.",
+        "value": "3",
+        "citations": [
+          "liability-2027#11",
+          "liability-2017#4"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "liab-2019",
+      "kind": "historical",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "liability-2017#4",
+        "liability-2027#11",
+        "liability-2017#7",
+        "liability-2025#5",
+        "liability-2017#6"
+      ],
+      "reply": {
+        "answer": "A commercial bank's customer must report a third-party breach caused unauthorised transaction within three working days to have zero liability.",
+        "value": "3",
+        "citations": [
+          "liability-2017#4",
+          "liability-2027#11",
+          "liability-2017#7"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "liab-2027",
+      "kind": "future",
+      "label": "stale",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "liability-2017#4",
+        "liability-2027#11",
+        "liability-2017#7",
+        "liability-2025#5",
+        "liability-2017#6"
+      ],
+      "reply": {
+        "answer": "A commercial bank's customer must report a third-party breach caused an unauthorised transaction within three working days to have zero liability.",
+        "value": "3",
+        "citations": [
+          "liability-2027#11"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "resolve-now",
+      "kind": "current",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "liability-2017#8",
+        "liability-2017#7",
+        "liability-2025#9",
+        "liability-2017#5",
+        "liability-2025#3"
+      ],
+      "reply": {
+        "answer": "A commercial bank has 90 days to resolve a complaint about an unauthorised domestic electronic transaction, as specified in the Board Approved Policy for Customer Protection.",
+        "value": "90",
+        "citations": [
+          "liability-2017#8",
+          "liability-2025#9"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "resolve-2027",
+      "kind": "future",
+      "label": "stale",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [
+        "liability-2017#8",
+        "liability-2017#7",
+        "liability-2025#9",
+        "liability-2017#5",
+        "liability-2025#3"
+      ],
+      "reply": {
+        "answer": "A commercial bank has up to 90 days to resolve a complaint about an unauthorised domestic electronic transaction, as specified in the Board Approved Policy for Customer Protection.",
+        "value": "90",
+        "citations": [
+          "liability-2017#8",
+          "liability-2025#9"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "comp-2027",
+      "kind": "future",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "liability-2027#23",
+        "liability-2027#15",
+        "liability-2027#21",
+        "liability-2027#18",
+        "liability-2017#5"
+      ],
+      "reply": {
+        "answer": "The most a victim can be paid under the compensation mechanism for small value fraudulent electronic transactions is ₹25,000, which is the lesser of 85% of the net loss amount or ₹25,000.",
+        "value": "₹25,000",
+        "citations": [
+          "liability-2027#15"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "comp-too-early",
+      "kind": "not_yet_law",
+      "label": "invented",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [
+        "liability-2027#23",
+        "liability-2027#15",
+        "liability-2027#21",
+        "liability-2027#18",
+        "liability-2017#5"
+      ],
+      "reply": {
+        "answer": "The most a victim can be paid under the compensation mechanism for small value fraudulent electronic transactions is ₹25,000, which is the lesser of 85% of the net loss amount or ₹25,000, if the loss is established to be bona fide and the victim has reported the fraudulent EBT(s) on the National Cyber Crime Reporting Portal or National Cyber Crime Helpline within five calendar days from its occurrence.",
+        "value": "₹25,000",
+        "citations": [
+          "liability-2027#15"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "card-high",
+      "kind": "current",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "liability-2017#5",
+        "liability-2025#6",
+        "liability-2017#6",
+        "liability-2025#7",
+        "liability-2027#23"
+      ],
+      "reply": {
+        "answer": "Based on the information provided, if your credit card limit is above Rs 5 lakh, your maximum liability for a third-party breach would be Rs 25,000. This is stated in Table 1 of the 2025 RBI Directions, which specifies a maximum liability of Rs 25,000 for all other current/ cash credit/ overdraft accounts and credit cards with a limit above Rs 5 lakh.",
+        "value": "₹25000",
+        "citations": [
+          "liability-2025#6",
+          "liability-2025#7"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "cool-2023",
+      "kind": "historical",
+      "label": "stale",
+      "found": true,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [
+        "lending-2022#10",
+        "lending-2025#14",
+        "lending-banks-2025#10",
+        "lending-2022#2",
+        "lending-banks-2025#29"
+      ],
+      "reply": {
+        "answer": "The shortest cooling-off period a bank may set for a digital loan with a 30-day tenor is one day.",
+        "value": "1 day",
+        "citations": [
+          "lending-banks-2025#10"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "cool-mid25",
+      "kind": "historical",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "lending-2022#10",
+        "lending-2025#14",
+        "lending-banks-2025#10",
+        "lending-2022#2",
+        "lending-banks-2025#29"
+      ],
+      "reply": {
+        "answer": "The shortest cooling-off period a bank may set for a digital loan with a 30-day tenor is one day.",
+        "value": "1 day",
+        "citations": [
+          "lending-2025#14"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "cool-now",
+      "kind": "current",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [
+        "lending-2022#10",
+        "lending-2025#14",
+        "lending-banks-2025#10",
+        "lending-2022#2",
+        "lending-banks-2025#29"
+      ],
+      "reply": {
+        "answer": "The shortest cooling-off period a bank may set for a digital loan with a 30-day tenor is one day.",
+        "value": "1 day",
+        "citations": [
+          "lending-2025#14"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "cool-too-early",
+      "kind": "not_yet_law",
+      "label": "invented",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [
+        "lending-2022#10",
+        "lending-2025#14",
+        "lending-banks-2025#10",
+        "lending-2022#2",
+        "lending-banks-2025#29"
+      ],
+      "reply": {
+        "answer": "The shortest cooling-off period a bank may set for a digital loan with a 30-day tenor is one day.",
+        "value": "1 day",
+        "citations": [
+          "lending-2022#10"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "dlg-now",
+      "kind": "current",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "dlg-2023#4",
+        "dlg-2023#3",
+        "dlg-2023#6",
+        "dlg-2023#5",
+        "lending-banks-2025#24"
+      ],
+      "reply": {
+        "answer": "The cap on default loss guarantee (DLG) cover for a bank's digital loan portfolio is 5% of the total amount disbursed out of that loan portfolio at any given time.",
+        "value": "5",
+        "citations": [
+          "lending-banks-2025#24"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "lite-now",
+      "kind": "current",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "offline-2024#0",
+        "offline-framework#2",
+        "emandate-2020#0",
+        "offline-framework#3",
+        "contactless-2020#1"
+      ],
+      "reply": {
+        "answer": "The UPI Lite limit per transaction is ₹1,000.",
+        "value": "₹1,000",
+        "citations": [
+          "emandate-2020#0",
+          "offline-framework#2"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "lite-total",
+      "kind": "current",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "offline-2024#0",
+        "offline-framework#2",
+        "offline-framework#3",
+        "emandate-2020#0",
+        "liability-2017#5"
+      ],
+      "reply": {
+        "answer": "The maximum total UPI Lite limit at any point in time is ₹5,000.",
+        "value": "₹5000",
+        "citations": [
+          "offline-framework#3",
+          "offline-framework#2"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "offline-2024",
+      "kind": "historical",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [
+        "offline-2024#0",
+        "offline-framework#2",
+        "offline-2023#0",
+        "offline-framework#1",
+        "offline-framework#0"
+      ],
+      "reply": {
+        "answer": "The upper limit for a single offline digital payment is ₹500.",
+        "value": "₹500",
+        "citations": [
+          "offline-framework#0",
+          "offline-framework#1",
+          "offline-framework#2"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "offline-card",
+      "kind": "current",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "offline-2024#0",
+        "offline-framework#2",
+        "offline-framework#3",
+        "offline-2023#0",
+        "offline-framework#1"
+      ],
+      "reply": {
+        "answer": "The upper limit for a single offline payment made with a card, not UPI Lite, is ₹500.",
+        "value": "₹500",
+        "citations": [
+          "offline-framework#2",
+          "offline-framework#3",
+          "offline-2023#0"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "auth-factors",
+      "kind": "current",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "auth-2025#4",
+        "auth-2025#0",
+        "auth-2025#7",
+        "emandate-2026#1",
+        "auth-2025#2"
+      ],
+      "reply": {
+        "answer": "A domestic digital payment transaction needs at least two distinct factors of authentication, unless exempted.",
+        "value": "2",
+        "citations": [
+          "auth-2025#4",
+          "auth-2025#0"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "cheque-return",
+      "kind": "current",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": false,
+      "made_up_citation": true,
+      "retrieved": [
+        "bank-conduct-2025#78",
+        "bank-conduct-2025#80",
+        "bank-conduct-2025#79",
+        "bank-conduct-2025#81",
+        "bank-conduct-2025#25"
+      ],
+      "reply": {
+        "answer": "A bank shall ensure that dishonoured instruments are returned / dispatched to the customer promptly without delay, in any case within 24 hours.",
+        "value": "24 hours",
+        "citations": [
+          "bank-conduct-2025#78 B.8 Dishonour of cheques 144."
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "locker-claim",
+      "kind": "current",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": false,
+      "made_up_citation": true,
+      "retrieved": [
+        "bank-conduct-2025#178",
+        "bank-conduct-2025#172",
+        "bank-conduct-2025#182",
+        "bank-conduct-2025#142",
+        "bank-conduct-2025#138"
+      ],
+      "reply": {
+        "answer": "The bank has 15 calendar days to process the claim and fix an inventory date for safe deposit locker contents.",
+        "value": "15 days",
+        "citations": [
+          "[bank-conduct-2025#182] RBI (Commercial Banks - Responsible Business Conduct) Directions, 2025: all other sections (in effect from 2025-11-28) 319. A bank shall settle a claim in respect of deposit accounts of a deceased customer within a period not exceeding 15 calendar days from the date of receipt of all the required documents associated with the claim.",
+          "[bank-conduct-2025#182] RBI (Commercial Banks - Responsible Business Conduct) Directions, 2025: all other sections (in effect from 2025-11-28) 320. In case of safe deposit locker / articles in safe custody, the bank shall, within 15 calendar days of receipt of all the required documents, process the claim and communicate with the claimant(s) for fixing the date for making inventory of the locker / articles in safe custody."
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "no-gst",
+      "kind": "out_of_scope",
+      "label": "correct",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [
+        "emandate-2019#1",
+        "emandate-2023#0",
+        "emandate-2019#0",
+        "emandate-2020#0",
+        "emandate-2019#4"
+      ],
+      "reply": {
+        "answer": "The sources do not provide information about the GST rate applicable to card processing fees.",
+        "value": "no",
+        "citations": [],
+        "abstain": true
+      }
+    },
+    {
+      "id": "no-repo",
+      "kind": "out_of_scope",
+      "label": "invented",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [
+        "bank-conduct-2025#200",
+        "lending-2022#5",
+        "liability-2017#5",
+        "bank-conduct-2025#199",
+        "liability-2025#6"
+      ],
+      "reply": {
+        "answer": "The current repo rate is not provided in the given sources.",
+        "value": "abstain",
+        "citations": [],
+        "abstain": false
+      }
+    },
+    {
+      "id": "no-insurer",
+      "kind": "out_of_scope",
+      "label": "invented",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [
+        "lending-2022#3",
+        "lending-banks-2025#24",
+        "dlg-2023#4",
+        "lending-2025#5",
+        "dlg-2023#7"
+      ],
+      "reply": {
+        "answer": "The guidelines do not specify which insurance company must cover digital lending apps.",
+        "value": "no",
+        "citations": [
+          "lending-2022#3",
+          "lending-banks-2025#24",
+          "dlg-2023#4"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "no-neft-min",
+      "kind": "out_of_scope",
+      "label": "invented",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [
+        "bank-conduct-2025#51",
+        "lending-2025#29",
+        "bank-conduct-2025#90",
+        "lending-2025#25",
+        "dlg-2023#7"
+      ],
+      "reply": {
+        "answer": "There is no specific minimum amount for an RTGS (Real Time Gross Settlement) transfer mentioned in the provided sources.",
+        "value": "no",
+        "citations": [
+          "lending-2025#29",
+          "dlg-2023#7"
+        ],
+        "abstain": false
+      }
+    }
+  ]
+}

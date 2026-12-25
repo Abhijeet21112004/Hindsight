@@ -1,0 +1,481 @@
+{
+  "config": {
+    "split": "dev",
+    "prompt": "v4",
+    "mode": "hybrid",
+    "setup": "dates",
+    "k": 5,
+    "limit": null,
+    "chat_model": "qwen2.5:3b",
+    "embed_model": "nomic-embed-text"
+  },
+  "labels": {
+    "stale": 1,
+    "correct": 16,
+    "missed": 1,
+    "invented": 2
+  },
+  "rows": [
+    {
+      "id": "em-now",
+      "kind": "current",
+      "label": "stale",
+      "found": true,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [
+        "emandate-2026#4",
+        "emandate-2026#2",
+        "emandate-2026#1",
+        "emandate-2026#3",
+        "emandate-2026#5"
+      ],
+      "reply": {
+        "answer": "A recurring e-mandate payment for an ordinary subscription can go through up to ₹1,00,000/- per transaction without additional authentication.",
+        "value": "₹1,00,000",
+        "citations": [
+          "emandate-2026#4"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "em-2020",
+      "kind": "historical",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": false,
+      "made_up_citation": true,
+      "retrieved": [
+        "emandate-2019#2",
+        "emandate-upi-2020#0",
+        "emandate-2019#0",
+        "emandate-2019#5",
+        "emandate-2019#1"
+      ],
+      "reply": {
+        "answer": "The recurring e-mandate payment for an ordinary subscription can go up to ₹2,000/- without additional authentication.",
+        "value": "₹2,000",
+        "citations": [
+          "emandate-2019#10",
+          "emandate-upi-2020#0"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "em-2021",
+      "kind": "historical",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "emandate-2020#0",
+        "emandate-2019#2",
+        "emandate-upi-2020#0",
+        "emandate-2019#0",
+        "emandate-2019#5"
+      ],
+      "reply": {
+        "answer": "The recurring e-mandate payment for an ordinary subscription can go up to ₹5,000/- without additional authentication.",
+        "value": "₹5,000",
+        "citations": [
+          "emandate-2020#0"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "em-2023",
+      "kind": "historical",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "emandate-2022#0",
+        "emandate-2020#0",
+        "emandate-2019#2",
+        "emandate-upi-2020#0",
+        "emandate-2019#0"
+      ],
+      "reply": {
+        "answer": "A recurring e-mandate payment for an ordinary subscription can go up to ₹15,000/- without additional authentication.",
+        "value": "₹15,000",
+        "citations": [
+          "emandate-2022#0"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "em-ins-2023",
+      "kind": "historical",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "emandate-2022#0",
+        "emandate-2020#0",
+        "emandate-2019#2",
+        "emandate-2019#0",
+        "emandate-2019#5"
+      ],
+      "reply": {
+        "answer": "The recurring e-mandate payment for an insurance premium can go up to ₹15,000/- without additional authentication.",
+        "value": "₹15,000",
+        "citations": [
+          "emandate-2022#0"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "em-ins-now",
+      "kind": "current",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "emandate-2026#4",
+        "emandate-2026#2",
+        "emandate-2026#1",
+        "emandate-2026#3",
+        "emandate-2026#5"
+      ],
+      "reply": {
+        "answer": "A recurring e-mandate payment for an insurance premium can go through without additional authentication up to ₹1,00,000/- per transaction.",
+        "value": "₹1,00,000",
+        "citations": [
+          "emandate-2026#4"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "em-notice",
+      "kind": "current",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "emandate-2026#2",
+        "emandate-2026#3",
+        "emandate-2026#4",
+        "emandate-2026#5",
+        "emandate-2026#1"
+      ],
+      "reply": {
+        "answer": "The customer must be notified at least 24 hours prior to the actual charge/debit of a recurring e-mandate.",
+        "value": "24 hours",
+        "citations": [
+          "emandate-2026#2"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "em-fastag",
+      "kind": "current",
+      "label": "missed",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "emandate-2026#3",
+        "emandate-2026#2",
+        "emandate-2026#4",
+        "emandate-2026#0",
+        "emandate-2026#1"
+      ],
+      "reply": {
+        "answer": "No, a pre-transaction notification is not required for e-mandates registered to auto-replenish balances of FASTag.",
+        "value": "none",
+        "citations": [
+          "emandate-2026#3"
+        ],
+        "abstain": true
+      }
+    },
+    {
+      "id": "em-too-early",
+      "kind": "not_yet_law",
+      "label": "invented",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [
+        "contactless-2015#0",
+        "liability-2017#0",
+        "contactless-2015#3",
+        "contactless-2015#1",
+        "liability-2017#7"
+      ],
+      "reply": {
+        "answer": "The amount for recurring e-mandate payments for an ordinary subscription can go up to Rs.2000/- without additional authentication.",
+        "value": "Rs.2000/-",
+        "citations": [
+          "contactless-2015#1"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "tap-now",
+      "kind": "current",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "contactless-2015#1",
+        "contactless-2020#1",
+        "contactless-2015#3",
+        "contactless-2020#0",
+        "offline-framework#2"
+      ],
+      "reply": {
+        "answer": "The per-transaction limit for a contactless card payment without a PIN is ₹5,000.",
+        "value": "₹5000",
+        "citations": [
+          "contactless-2020#1"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "tap-2018",
+      "kind": "historical",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "contactless-2015#1",
+        "contactless-2015#3",
+        "contactless-2015#2",
+        "liability-2017#5",
+        "contactless-2015#0"
+      ],
+      "reply": {
+        "answer": "The per-transaction limit for a contactless card payment without a PIN is Rs.2000/-.",
+        "value": "Rs.2000/-",
+        "citations": [
+          "contactless-2015#1",
+          "contactless-2015#3"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "tap-gap",
+      "kind": "historical",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "contactless-2015#1",
+        "contactless-2015#3",
+        "contactless-2015#2",
+        "emandate-2019#5",
+        "emandate-2019#1"
+      ],
+      "reply": {
+        "answer": "The per-transaction limit for a contactless card payment without a PIN is Rs.2000/-.",
+        "value": "Rs.2000/-",
+        "citations": [
+          "contactless-2015#1",
+          "contactless-2015#3"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "upi-fail",
+      "kind": "current",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [
+        "failed-txn-2019#5",
+        "failed-txn-2019#7",
+        "failed-txn-2019#6",
+        "bank-conduct-2025#183",
+        "failed-txn-2019#4"
+      ],
+      "reply": {
+        "answer": "If a UPI transfer is debited but never credited, the compensation due per day of delay is ₹100/-.",
+        "value": "₹100/-",
+        "citations": [
+          "failed-txn-2019#4"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "atm-fail",
+      "kind": "current",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "failed-txn-2019#4",
+        "failed-txn-2019#6",
+        "failed-txn-2019#7",
+        "failed-txn-2019#5",
+        "liability-2025#9"
+      ],
+      "reply": {
+        "answer": "The transaction must be reversed within T + 5 days.",
+        "value": "T + 5 days",
+        "citations": [
+          "failed-txn-2019#4"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "bsbd-convert",
+      "kind": "current",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": false,
+      "made_up_citation": true,
+      "retrieved": [
+        "bank-conduct-2025#53",
+        "bank-conduct-2025#54",
+        "bank-conduct-2025#50",
+        "bank-conduct-2025#52",
+        "bank-conduct-2025#154"
+      ],
+      "reply": {
+        "answer": "A bank must convert a savings account to a BSBD account within seven days of receipt of a written request from the customer.",
+        "value": "7 days",
+        "citations": [
+          "bank-conduct-2025#90"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "nominee-ack",
+      "kind": "current",
+      "label": "correct",
+      "found": true,
+      "cited_evidence": true,
+      "made_up_citation": false,
+      "retrieved": [
+        "bank-conduct-2025#154",
+        "liability-2025#8",
+        "bank-conduct-2025#27",
+        "bank-conduct-2025#153",
+        "bank-conduct-2025#155"
+      ],
+      "reply": {
+        "answer": "A bank shall give acknowledgement to the customers within three working days of receiving the forms of registration, cancellation and / or variation of nomination.",
+        "value": "3",
+        "citations": [
+          "bank-conduct-2025#154"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "no-governor",
+      "kind": "out_of_scope",
+      "label": "correct",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [
+        "bank-conduct-2025#267",
+        "bank-conduct-2025#268",
+        "bank-conduct-2025#271",
+        "bank-conduct-2025#269",
+        "bank-conduct-2025#2"
+      ],
+      "reply": {
+        "answer": "The sources do not state this.",
+        "value": "none",
+        "citations": [],
+        "abstain": true
+      }
+    },
+    {
+      "id": "no-crypto",
+      "kind": "out_of_scope",
+      "label": "correct",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [
+        "bank-conduct-2025#98",
+        "bank-conduct-2025#263",
+        "bank-conduct-2025#99",
+        "bank-conduct-2025#199",
+        "bank-conduct-2025#210"
+      ],
+      "reply": {
+        "answer": "The sources do not state this.",
+        "value": "none",
+        "citations": [],
+        "abstain": true
+      }
+    },
+    {
+      "id": "no-upi-day",
+      "kind": "out_of_scope",
+      "label": "invented",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [
+        "failed-txn-2019#5",
+        "offline-2024#0",
+        "failed-txn-2019#7",
+        "offline-framework#2",
+        "liability-2025#6"
+      ],
+      "reply": {
+        "answer": "The maximum total amount a person can transfer by UPI in one day is ₹5,000.",
+        "value": "₹5,000",
+        "citations": [
+          "offline-framework#2"
+        ],
+        "abstain": false
+      }
+    },
+    {
+      "id": "no-fd-rate",
+      "kind": "out_of_scope",
+      "label": "correct",
+      "found": false,
+      "cited_evidence": false,
+      "made_up_citation": false,
+      "retrieved": [
+        "bank-conduct-2025#82",
+        "bank-conduct-2025#183",
+        "bank-conduct-2025#83",
+        "bank-conduct-2025#72",
+        "bank-conduct-2025#203"
+      ],
+      "reply": {
+        "answer": "The RBI Directions do not specify a particular interest rate for a one-year fixed deposit.",
+        "value": "none",
+        "citations": [
+          "bank-conduct-2025#72",
+          "bank-conduct-2025#83",
+          "bank-conduct-2025#203"
+        ],
+        "abstain": true
+      }
+    }
+  ]
+}
